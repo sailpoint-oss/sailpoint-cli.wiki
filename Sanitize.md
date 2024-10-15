@@ -1,5 +1,3 @@
-## Sanitize
-
 Learn how to use the CLI to sanitize your HAR files in this guide.
 
 When you're troubleshooting issues you encounter using Identity Security Cloud, some of the most helpful data can be contained in a HAR file collected from your browser's API calls made while replicating the issue.
