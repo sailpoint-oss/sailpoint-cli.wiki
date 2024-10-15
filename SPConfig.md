@@ -1,5 +1,3 @@
-## SPConfig
-
 Learn how to use the CLI to import and export configurations.
 
 You can use the [SP Config APIs](/docs/api/beta/sp-config) to import configurations into ISC and export them out.
