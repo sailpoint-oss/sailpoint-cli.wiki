@@ -2,7 +2,7 @@
 - [Clusters](Clusters)
 - [Connectors](Connectors)
 - [Getting Started](Getting-Started)
-- [Sanitize}(Sanitize)
+- [Sanitize](Sanitize)
 - [Search](Search)
 - [Set](Set)
 - [SPConfig](SPConfig)
