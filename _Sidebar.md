@@ -1,5 +1,9 @@
 ## Table of Contents
 - [Clusters](Clusters)
+  - [List clusters](Clusters#list-clusters)
+  - [Get cluster by ID](Clusters#get-cluster-by-id)
+  - [Get cluster's log configuration](Clusters#get-clusters-log-configuration)
+  - [Set cluster's log configuration](Clusters#set-clusters-log-configuration)
 - [Connectors](Connectors)
 - [Getting Started](Getting-Started)
 - [Sanitize](Sanitize)
