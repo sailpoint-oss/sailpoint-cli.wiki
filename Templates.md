@@ -1,4 +1,3 @@
-## Templates
  - [Report Template](#report-template)
  - [Search Template](#search-template)
  - [SPConfig Template](#spconfig-template)
