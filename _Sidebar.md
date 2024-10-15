@@ -10,3 +10,6 @@
 - [VA](VA)
 - [Workflows](Workflows)
 - [Templates](Templates)
+  - [Report Template](Report-Template)
+  - [Search Template](Search-Template)
+  - [SPConfig Template](SPConfig-Template)
