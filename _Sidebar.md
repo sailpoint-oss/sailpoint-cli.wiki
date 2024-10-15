@@ -1,4 +1,11 @@
 ## Table of Contents
-- [Getting Started](Getting-Started)
 - [Clusters](Clusters)
 - [Connectors](Connectors)
+- [Getting Started](Getting-Started)
+- [Sanitize}(Sanitize)
+- [Search](Search)
+- [Set](Set)
+- [SPConfig](SPConfig)
+- [Transforms](Transforms)
+- [VA](VA)
+- [Workflows](Workflows)
