@@ -9,3 +9,4 @@
 - [Transforms](Transforms)
 - [VA](VA)
 - [Workflows](Workflows)
+- [Templates](Templates)
