@@ -27,7 +27,7 @@
   - [Configuration](Getting-Started#configuration)
     - [OAuth Authentication](Getting-Started#oauth-authentication)
     - [PAT Authentication](Getting-Started#pat-authentication)
-  - [Environment variable configuration](#environment-variable-configuration)
+  - [Environment variable configuration](Getting-Started#environment-variable-configuration)
   - [Usage](Getting-Started#usage)
   - [GitHub](Getting-Started#github)
   - [Contribution](Getting-Started#contribution)
