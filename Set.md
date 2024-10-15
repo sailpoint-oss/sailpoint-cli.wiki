@@ -1,5 +1,3 @@
-## Set
-
 Learn how to configure your CLI settings in this guide.
 
 This includes setting your authentication mode, your debug mode, and the filepaths for the templates your CLI uses to make your search and export processes easier.
