@@ -1,5 +1,3 @@
-## Connectors
-
 Learn how to use the CLI to create, manage, and test SaaS connectors in this guide.
 
 You can use SaaS connectors to serve as bridges between your Identity Security Cloud (ISC) tenant and other source systems without the use of a Virtual Appliance (VA). For more information about the SaaS connectors, refer to the [SaaS Connectivity](/docs/connectivity/saas-connectivity) guide.
