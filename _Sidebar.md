@@ -33,6 +33,9 @@
   - [Contribution](Getting-Started#contribution)
   - [Questions](Getting-Started#questions)
 - [Sanitize](Sanitize)
+  - [Functionality](Sanitize#functionality)
+  - [Command](Sanitize#command)
+
 - [Search](Search)
 - [Set](Set)
 - [SPConfig](SPConfig)
