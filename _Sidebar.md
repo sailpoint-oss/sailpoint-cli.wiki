@@ -11,6 +11,7 @@
   - [Request access token with client credentials grant flow](Authentication#request-access-token-with-client-credentials-grant-flow)
   - [Request access token with authorization code grant flow](Authentication#request-access-token-with-authorization-code-grant-flow)
   - [Request access token with refresh token grant flow](Authentication#request-access-token-with-refresh-token-grant-flow)
+  - [OAuth token response](Authentication#oauth-token-response)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
