@@ -5,7 +5,7 @@
   - [Rate Limits](API#rate-limits)
   - [API Tools](API#api-tools)
 - [Authentication](Authentication)
-  - [Find your tenant's OAuth details](Authentication#find-your-tenant's-oauth-details)
+  - [Find your tenant's OAuth details](Authentication#find-your-tenants-oauth-details)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
