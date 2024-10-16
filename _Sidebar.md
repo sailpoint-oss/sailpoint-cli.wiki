@@ -4,6 +4,7 @@
   - [Make Your First API Call](API#make-your-first-api-call)
   - [Rate Limits](API#rate-limits)
   - [API Tools](API#api-tools)
+- [Authentication](Authentication)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
