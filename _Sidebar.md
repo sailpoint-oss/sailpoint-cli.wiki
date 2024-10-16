@@ -13,6 +13,7 @@
   - [Request access token with refresh token grant flow](Authentication#request-access-token-with-refresh-token-grant-flow)
   - [OAuth token response](Authentication#oauth-token-response)
   - [More Information](Authentication#more-information)
+  - [Troubleshooting](Authentication#troubleshooting)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
