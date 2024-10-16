@@ -87,16 +87,21 @@ Any ISC user can generate a PAT. To do so, follow these steps:
 
 2. Click **New Token** and enter a meaningful description to help differentiate the token from others.
 
----
-**Warning: The New Token button will be disabled when you reach the limit of 10 personal access tokens per user.**  
+
+**Warning:**  
+The New Token button will be disabled when you reach the limit of 10 personal access tokens per user.  
 To avoid reaching this limit, it is recommended that you delete any tokens that are no longer necessary.
+
 ---
+
 
 3. Click **Create Token** to generate and view the two components that comprise the token: the `Client ID` and the `Client Secret`.
 
+**Important:**  
+After you create the token, the value of the Client ID will be visible in the Personal Access Tokens list, but the corresponding Secret will not be visible after you close the window. **Store the Secret somewhere secure.**
+
 ---
-**Important:** After you create the token, the value of the Client ID will be visible in the Personal Access Tokens list, but the corresponding Secret will not be visible after you close the window. **Store the Secret somewhere secure.**
----
+
 4. Copy both values somewhere that will be secure and accessible to you when you need to use the the token.
 
 To generate a personal access token from the API, use the [create personal access token endpoint](/docs/api/beta/create-personal-access-token).
