@@ -9,6 +9,7 @@
   - [Generate a personal access token](Authentication#generate-a-personal-access-token)
   - [Choose authorization grant flow](Authentication#choose-authorization-grant-flow)
   - [Request access token with client credentials grant flow](Authentication#request-access-token-with-client-credentials-grant-flow)
+  - [Request access token with authorization code grant flow](Autentication#request-access-token-with-authorization-code-grant-flow)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
