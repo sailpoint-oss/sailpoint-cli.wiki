@@ -113,7 +113,7 @@ There are several different authorization flows that OAuth 2.0 supports, and eac
 
 One way to determine which authorization flow you need to use is to look at the specification for the endpoint you want to use. The endpoint will have the supported OAuth flows listed under the 'Authorization' dropdown, like the [List Access Profiles endpoint](https://developer.sailpoint.com/docs/api/beta/list-access-profiles):
 
-![Authorization Dropdown](./img/authorization/authorization-dropdown.png)
+![authorization-dropdown](https://github.com/user-attachments/assets/499a95ee-9b52-449b-8351-f91ed2ab32b1)
 
 For more information about how to choose the best grant flow for your use case, refer to [Grant Flow Use Cases](#grant-flow-use-cases)
 
