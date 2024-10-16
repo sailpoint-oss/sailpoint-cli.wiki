@@ -7,6 +7,7 @@
 - [Authentication](Authentication)
   - [Find your tenant's OAuth details](Authentication#find-your-tenants-oauth-details)
   - [Generate a personal access token](Authentication#generate-a-personal-access-token)
+  - [Choose authorization grant flow](Authentication#choose-authorization-grant-flow)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
