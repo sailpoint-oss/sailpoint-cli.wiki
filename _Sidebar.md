@@ -1,6 +1,7 @@
 ## Table of Contents
 - [API](API)
   - [Find Your Tenant Name](API#find-your-tenant-name)
+  - [Make Your First API Call](API#make-your-first-api-call)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
