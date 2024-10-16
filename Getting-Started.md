@@ -95,7 +95,7 @@ sudo yum localinstall /path/to/rpm/package/sail_x.x.x_linux_amd64.rpm
 
 To configure the CLI to connect and authenticate to your ISC tenant, you must do the following:
 
-- Find your tenant name. To learn how to find it, refer to [Getting Started](/docs/api/getting-started#find-your-tenant-name). The CLI will use this tenant name to connect to your ISC instance.
+- Find your tenant name. To learn how to find it, refer to [Getting Started](API). The CLI will use this tenant name to connect to your ISC instance.
 - OAuth
 - PAT | Create a personal access token (PAT). Make sure to note the "Client ID" and "Client Secret." The CLI needs this information to authenticate successfully. To learn how to create a PAT, refer to [Personal Access Tokens](/docs/api/authentication#generate-a-personal-access-token).
 
