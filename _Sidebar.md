@@ -1,5 +1,6 @@
 ## Table of Contents
 - [API](API)
+  - [Find Your Tenant Name](API#find-your-tenant-name)
 - [Clusters](Clusters)
   - [List clusters](Clusters#list-clusters)
   - [Get cluster by ID](Clusters#get-cluster-by-id)
